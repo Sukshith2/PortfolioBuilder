@@ -23,7 +23,7 @@ const Prereviwe = ({portfolio}) => {
         return (
         <div key={index} className='mb-4'>
           <p className='font-semibold'>{exp.role}</p>
-          <p className="text-gray-600">{exp.company} - {exp.duration} </p>
+          <p className="text-gray-600">{exp.company} - <span className='text-gray-500 text-sm'>{exp.startDate} - {exp.isPresent ? "Present" : exp.endDate}</span> </p>
           <p className="text-gray-700">{exp.roleDescription}</p>
           
         </div>
