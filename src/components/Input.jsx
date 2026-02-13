@@ -4,7 +4,7 @@ const Input = ({ value, onChange, placeholder }) => {
       value={value}
       onChange={onChange}
       placeholder={placeholder}
-      className="w-full mb-3 p-2 border rounded"
+      className="max-w-1/2 flex flex-wrap gap-4 mb-3 p-2 border rounded"
     />
   );
 };
